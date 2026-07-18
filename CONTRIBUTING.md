@@ -27,5 +27,43 @@ making a tag for each episode (this jives well with the past-dated commits above
 to from the episode metadata/page.
 
 ## Software to automate
-It seems like it would be nice to have some software scripts that pull all this together. Merge requests welcome!
-Python is nice, but so are other languages. No comment on the text editor.
+You can use the provided Python scripts to automate pulling episode data and media. Note that these scripts have built-in rate limits to be respectful of the servers.
+
+- `archive_twit.py`: Archives older episodes from TWiT.tv (Episodes 1-761).
+- `archive_hackaday.py`: Archives newer episodes from Hackaday (Episodes 762+).
+
+### Setup
+It is recommended to use a Python virtual environment to manage dependencies.
+
+**1. Create and activate a virtual environment:**
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+**2. Install dependencies:**
+```bash
+pip install -r requirements.txt
+```
+
+*(Note: `yt-dlp` requires Python 3.9+ and also requires `ffmpeg` installed on your system to merge video and audio streams into an mp4. On Debian/Ubuntu you can install it via `sudo apt install ffmpeg`.)*
+
+### Usage
+
+**Archive a range of episodes:**
+```bash
+python archive_twit.py --start 100 --end 110
+python archive_hackaday.py --start 800 --end 805
+```
+
+**Archive specific episodes:**
+```bash
+python archive_twit.py --episodes 150,152,155
+```
+
+**Set output directory:**
+```bash
+python archive_twit.py --output-dir /path/to/archive
+```
+
+These scripts will download the metadata (JSON), audio (MP3), and video (MP4) to an `episodes/` subdirectory.
