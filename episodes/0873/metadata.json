@@ -1,0 +1,26 @@
+{
+    "episode_number": 873,
+    "title": "FLOSS Weekly Episode 873: Wait, That’s Not Open Source!",
+    "date": "2026-07-01",
+    "summary": "This week Jonathan chats with Andy Gryc and Aaron Basset about QNX, and the interesting Open Source history and future of that embedded OS. Why does QNX Everywhere feel more open, and why do you need to register an account to download images? All that and more — Watch to find out!",
+    "guests": [],
+    "related_links": [
+        {
+            "text": "Open-source Dashboard: https://oss.qnx.com/",
+            "url": "https://oss.qnx.com/"
+        },
+        {
+            "text": "GitHub Repository: https://github.com/qnx-ports",
+            "url": "https://github.com/qnx-ports"
+        },
+        {
+            "text": "QNX Everywhere webpage: https://qnx.software/en/developers/get-started/qnx-everywhere",
+            "url": "https://qnx.software/en/developers/get-started/qnx-everywhere"
+        }
+    ],
+    "source_url": "https://hackaday.com/2026/07/01/floss-weekly-episode-873-wait-thats-not-open-source/",
+    "media": {
+        "audio": "https://traffic.libsyn.com/forcedn/b27a1a7a-dbb9-4922-ac3e-601e2d6ca1e1/FLOSS-873.mp3",
+        "video": "https://www.youtube.com/embed/lAfXjBkzxxc?feature=oembed"
+    }
+}

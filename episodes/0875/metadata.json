@@ -1,0 +1,26 @@
+{
+    "episode_number": 875,
+    "title": "FLOSS Weekly Episode 875: JavaScript As A Systems Language",
+    "date": "2026-07-15",
+    "summary": "This week Jonathan chats with Nariman Jelveh about Puter! It’s the project that takes the idea of the Browser-as-the-OS seriously. Why did a simulated desktop on the web take off, what the story of making it Open Source, and what’s coming next? Watch to find out!",
+    "guests": [],
+    "related_links": [
+        {
+            "text": "https://github.com/jelveh",
+            "url": "https://github.com/jelveh"
+        },
+        {
+            "text": "https://github.com/HeyPuter/puter",
+            "url": "https://github.com/HeyPuter/puter"
+        },
+        {
+            "text": "https://puter.com/",
+            "url": "https://puter.com/"
+        }
+    ],
+    "source_url": "https://hackaday.com/2026/07/15/floss-weekly-episode-875-javascript-as-a-systems-language/",
+    "media": {
+        "audio": "https://traffic.libsyn.com/forcedn/b27a1a7a-dbb9-4922-ac3e-601e2d6ca1e1/FLOSS-875.mp3",
+        "video": "https://www.youtube.com/embed/9vrzEvWiALw?feature=oembed"
+    }
+}

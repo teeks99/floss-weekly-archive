@@ -1,0 +1,26 @@
+{
+    "episode_number": 870,
+    "title": "FLOSS Weekly Episode 870: Open Source Gardening",
+    "date": "2026-06-10",
+    "summary": "This week Jonathan chats with Alexander Neumann about Restic, a particularly compelling backup and restore solution written in Go. Why did the world need one more backup program? And what’s Alexander’s personal take on transitioning from programmer to maintainer? Watch to find out!",
+    "guests": [],
+    "related_links": [
+        {
+            "text": "https://restic.net/",
+            "url": "https://restic.net/"
+        },
+        {
+            "text": "https://github.com/restic/restic",
+            "url": "https://github.com/restic/restic"
+        },
+        {
+            "text": "https://fosstodon.org/@restic",
+            "url": "https://fosstodon.org/@restic"
+        }
+    ],
+    "source_url": "https://hackaday.com/2026/06/10/floss-weekly-episode-870-open-source-gardening/",
+    "media": {
+        "audio": "https://traffic.libsyn.com/forcedn/b27a1a7a-dbb9-4922-ac3e-601e2d6ca1e1/FLOSS-870.mp3",
+        "video": "https://www.youtube.com/embed/BSIV52iiWSU?feature=oembed"
+    }
+}

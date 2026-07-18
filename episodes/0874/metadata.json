@@ -1,0 +1,30 @@
+{
+    "episode_number": 874,
+    "title": "FLOSS Weekly Episode 874: Really, We Do PDFs",
+    "date": "2026-07-08",
+    "summary": "This week Jonathan chats with Andrea Gallo about RISC-V! What does it mean for RISC-V to be an Open ISA? Where is RISC-V popping up, and what’s the new frontier? Watch to find out!",
+    "guests": [],
+    "related_links": [
+        {
+            "text": "NVIDIA Talk",
+            "url": "https://www.youtube.com/watch?v=C5A9z_Yk0KA"
+        },
+        {
+            "text": "Training Courses",
+            "url": "https://riscv.org/community/training/"
+        },
+        {
+            "text": "RISC-V Keynote: The Architecture of Intelligence: From Data Center to Edge",
+            "url": "https://www.youtube.com/watch?v=9KbeSe_yDmU"
+        },
+        {
+            "text": "RISC-V Developer Workshops",
+            "url": "https://community.riscv.org/events/details/risc-v-international-risc-v-academy-presents-risc-v-developer-workshops-at-risc-v-summit-europe/"
+        }
+    ],
+    "source_url": "https://hackaday.com/2026/07/08/floss-weekly-episode-874-really-we-do-pdfs/",
+    "media": {
+        "audio": "https://traffic.libsyn.com/forcedn/b27a1a7a-dbb9-4922-ac3e-601e2d6ca1e1/FLOSS-874.mp3",
+        "video": "https://www.youtube.com/embed/UbSsmwglMng?feature=oembed"
+    }
+}

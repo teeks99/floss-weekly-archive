@@ -1,0 +1,26 @@
+{
+    "episode_number": 871,
+    "title": "FLOSS Weekly Episode 871: Rust Won’t Save You",
+    "date": "2026-06-17",
+    "summary": "This week Jonathan chats with Florian Gilcher about Rust and Ferrous Systems! How have we gotten here, what’s coming next, and what’s new in the Rust world? Watch to find out!",
+    "guests": [],
+    "related_links": [
+        {
+            "text": "http://www.ferrous-systems.com",
+            "url": "http://www.ferrous-systems.com"
+        },
+        {
+            "text": "http://www.ferrocene.dev",
+            "url": "http://www.ferrocene.dev"
+        },
+        {
+            "text": "http://www.oxidizeconf.com",
+            "url": "http://www.oxidizeconf.com"
+        }
+    ],
+    "source_url": "https://hackaday.com/2026/06/17/floss-weekly-episode-871-rust-wont-save-you/",
+    "media": {
+        "audio": "https://traffic.libsyn.com/forcedn/b27a1a7a-dbb9-4922-ac3e-601e2d6ca1e1/FLOSS-871.mp3",
+        "video": "https://www.youtube.com/embed/rh317oLXk0k?feature=oembed"
+    }
+}
