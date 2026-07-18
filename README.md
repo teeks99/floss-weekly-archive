@@ -35,6 +35,11 @@ links to the projects that are fetured in that episode.
 *   [Shawn Powers](https://en.wikipedia.org/wiki/Shawn_Powers)
 *   Jonathan Bennett
 *   Katherine Druckman
+*   Jeff Massie
+*   Elliot Williams
+*   Robert Campbell
+*   David Ruggles
+*   Ben Meadors
 
 
 ## 2006
@@ -1001,19 +1006,19 @@ links to the projects that are fetured in that episode.
 
 | Episode     | Date               | Host                                       | Guest                                                  | Project / Company |
 |-------------|--------------------|--------------------------------------------|--------------------------------------------------------|--|
-| Episode 860 | January 14, 2026   | Jonathan Bennett, Randal Schwartz          | Jose Valim                                             | Elixr origin story |
-| Episode 861 | Januray 21, 2026   | Jonathan Bennett                           | Nicholas Adams                                         | Big Databases With OpenRiak |
-| Episode 862 | Januray 28, 2026   | Jonathan Bennett                           | Toke Hoiland-Jorgensen                                 | Have Your CAKE And Eat It Too |
-| Episode 863 | February 4, 2026   | Jonathan Bennett                           | Olaf Andreas Schulte, Lars Kiesow                      | Opencast: That Code Is There For A Reason |
-| Episode 864 | February 11, 2026  | Jonathan Bennett                           | Bill Shots                                             | Work Hard, Save Money, Retire Early |
-| Episode 865 | March 4, 2026      | Jonathan Bennett                           | Philippe Humeau                                        | Multiplayer Firewall |
-| Episode 866 | March 18, 2026     | Jonathan Bennett                           | Valentyn Danylchuk                                     | BreezyBox And Embedded Compilers |
-| Episode 867 | March 25, 2026     | Jonathan Bennett                           | Milo Schwartz                                          | Pangolin: People Can Lie |
-| Episode 868 | April 22, 2026     | Jonathan Bennett                           | Johannes Millan                                        | Remove The Noodles |
-| Episode 869 | April 29, 2026     | Jonathan Bennett                           | Andrei, Mahir, and Praneeth                            | Linux On Your Toaster |
-| Episode 870 | June 10, 2026      | Jonathan Bennett                           | Alexander Neumann                                      | Open Source Gardening |
-| Episode 871 | June 17, 2026      | Jonathan Bennett                           | Florian Gilcher                                        | Rust Won't Save You |
+| Episode 860 | January 14, 2026   | Jonathan Bennett, Randal Schwartz          | Jose Valim                                             | [Elixr](https://en.wikipedia.org/wiki/Elixir_(programming_language)) origin story |
+| Episode 861 | Januray 21, 2026   | Jonathan Bennett                           | Nicholas Adams                                         | Big Databases With [OpenRiak](https://github.com/OpenRiak) - Fork of [Riak](https://en.wikipedia.org/wiki/Riak)|
+| Episode 862 | Januray 28, 2026   | Jonathan Bennett                           | Toke Hoiland-Jorgensen                                 | Have Your CAKE And Eat It Too - CAKE_MQ|
+| Episode 863 | February 4, 2026   | Jonathan Bennett                           | Olaf Andreas Schulte, Lars Kiesow                      | [Opencast](https://opencast.org/): That Code Is There For A Reason |
+| Episode 864 | February 11, 2026  | Jonathan Bennett                           | Bill Shots                                             | Work Hard, Save Money, Retire Early - [Linux Command Line Book](https://linuxcommand.org/)|
+| Episode 865 | March 4, 2026      | Jonathan Bennett                           | Philippe Humeau                                        | Multiplayer Firewall - [Crowdsec](https://crowdsec.net/)|
+| Episode 866 | March 18, 2026     | Jonathan Bennett                           | Valentyn Danylchuk                                     | [BreezyBox](https://github.com/valdanylchuk/breezybox) And Embedded Compilers|
+| Episode 867 | March 25, 2026     | Jonathan Bennett                           | Milo Schwartz                                          | Pangolin: People Can Lie - [Pangolin](https://pangolin.net/) open source tunnelling|
+| Episode 868 | April 22, 2026     | Jonathan Bennett                           | Johannes Millan                                        | Remove The Noodles - [Super Productivity](https://super-productivity.com/) and [Parallel Code](https://parallelcode.app/)|
+| Episode 869 | April 29, 2026     | Jonathan Bennett                           | Andrei, Mahir, and Praneeth                            | Linux On Your Toaster - Developing at [Texas Insturments](https://en.wikipedia.org/wiki/Texas_Instruments)|
+| Episode 870 | June 10, 2026      | Jonathan Bennett                           | Alexander Neumann                                      | Open Source Gardening - [Restic Backup](https://restic.net/)|
+| Episode 871 | June 17, 2026      | Jonathan Bennett                           | Florian Gilcher                                        | Rust Won't Save You - [Rust Language](https://en.wikipedia.org/wiki/Rust_(programming_language)) |
 | Episode 872 | June 24, 2026      | Jonathan Bennett                           | Tristan Sherliker                                      | I'm Not Satoshi |
-| Episode 873 | July 1, 2026       | Jonathan Bennett                           | Andy Gryc, Aaron Basset                                | Wait, That's Not Open Source! |
-| Episode 874 | July 8, 2026       | Jonathan Bennett                           | Andrea Gallo                                           | Really, We Do PDFs |
-| Episode 875 | July 15, 2026      | Jonathan Bennett                           | Nariman Jelveh                                         | JavaScript As A Systems Language |
+| Episode 873 | July 1, 2026       | Jonathan Bennett                           | Andy Gryc, Aaron Basset                                | Wait, That's Not Open Source! - [QNX](https://en.wikipedia.org/wiki/QNX)|
+| Episode 874 | July 8, 2026       | Jonathan Bennett                           | Andrea Gallo                                           | Really, We Do PDFs - [RISC-V](https://en.wikipedia.org/wiki/RISC-V)|
+| Episode 875 | July 15, 2026      | Jonathan Bennett                           | Nariman Jelveh                                         | JavaScript As A Systems Language - [Puter](https://puter.com/) web based computer|
