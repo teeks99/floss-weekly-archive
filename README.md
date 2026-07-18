@@ -1011,3 +1011,9 @@ links to the projects that are fetured in that episode.
 | Episode 867 | March 25, 2026     | Jonathan Bennett                           | Milo Schwartz                                          | Pangolin: People Can Lie |
 | Episode 868 | April 22, 2026     | Jonathan Bennett                           | Johannes Millan                                        | Remove The Noodles |
 | Episode 869 | April 29, 2026     | Jonathan Bennett                           | Andrei, Mahir, and Praneeth                            | Linux On Your Toaster |
+| Episode 870 | June 10, 2026      | Jonathan Bennett                           | Alexander Neumann                                      | Open Source Gardening |
+| Episode 871 | June 17, 2026      | Jonathan Bennett                           | Florian Gilcher                                        | Rust Won't Save You |
+| Episode 872 | June 24, 2026      | Jonathan Bennett                           | Tristan Sherliker                                      | I'm Not Satoshi |
+| Episode 873 | July 1, 2026       | Jonathan Bennett                           | Andy Gryc, Aaron Basset                                | Wait, That's Not Open Source! |
+| Episode 874 | July 8, 2026       | Jonathan Bennett                           | Andrea Gallo                                           | Really, We Do PDFs |
+| Episode 875 | July 15, 2026      | Jonathan Bennett                           | Nariman Jelveh                                         | JavaScript As A Systems Language |
